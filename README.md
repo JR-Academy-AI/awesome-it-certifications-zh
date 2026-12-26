@@ -133,6 +133,10 @@ Claude 认证考试通过 Pearson VUE 预约；认证页托管在 Anthropic 官�
 
 - [Claude Certification Program - Pearson VUE](https://www.pearsonvue.com/us/en/anthropic.html) - 官方预约入口。
 
+**第三方练习**
+
+- [Claude 认证模拟考试](https://szymonpaluch.com/claude-certification-practice-exams) - 根据公开考试指南编写的非官方英文原创练习题，免费免注册，提供逐题解析和各知识领域的得分。
+
 **考证匠（我方产品）**
 
 - [Claude 认证怎么考](https://cert.jracademy.ai/claude/) - 中文概览，介绍各 Claude 认证与备考方式。
