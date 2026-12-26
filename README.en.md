@@ -133,6 +133,10 @@ Claude certification exams are booked through Pearson VUE; the certification pag
 
 - [Claude Certification Program - Pearson VUE](https://www.pearsonvue.com/us/en/anthropic.html) - Official booking entry.
 
+**Third-party practice**
+
+- [Claude certification practice exams](https://szymonpaluch.com/claude-certification-practice-exams) - Free unofficial practice in English with no account required, original questions based on the public guides, answer explanations and scores by domain.
+
 **CertMaster (our product)**
 
 - [How the Claude certifications work](https://cert.jracademy.ai/claude/) - Chinese overview of the Claude certifications and prep options.
